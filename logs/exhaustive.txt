@@ -1,0 +1,18 @@
+Least number of copies over ALL graphs with n vertices, for T(n) and for T(n)-1 edges.
+Commands: python3 src/triangulations.py 10 tri10.txt ; cc -O2 -o least src/least.c ;
+geng -q N E:E | ./least tri10.txt g6     (geng is part of nauty; it lists the graphs up to isomorphism)
+
+graph6 input, n=4, 6 edges: 1 graphs, least number 1, attained 1 times
+graph6 input, n=4, 5 edges: 1 graphs, least number 0, attained 1 times
+graph6 input, n=5, 9 edges: 1 graphs, least number 3, attained 1 times
+graph6 input, n=5, 8 edges: 2 graphs, least number 0, attained 1 times
+graph6 input, n=6, 12 edges: 5 graphs, least number 1, attained 1 times
+graph6 input, n=6, 11 edges: 9 graphs, least number 0, attained 2 times
+graph6 input, n=7, 16 edges: 21 graphs, least number 3, attained 1 times
+graph6 input, n=7, 15 edges: 41 graphs, least number 0, attained 2 times
+graph6 input, n=8, 20 edges: 221 graphs, least number 3, attained 2 times
+graph6 input, n=8, 19 edges: 402 graphs, least number 0, attained 4 times
+graph6 input, n=9, 25 edges: 3252 graphs, least number 6, attained 2 times
+graph6 input, n=9, 24 edges: 5995 graphs, least number 0, attained 3 times
+graph6 input, n=10, 30 edges: 136433 graphs, least number 6, attained 6 times
+graph6 input, n=10, 29 edges: 241577 graphs, least number 0, attained 8 times

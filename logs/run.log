@@ -1,0 +1,64 @@
+4 vertices: 1 triangulations
+5 vertices: 1 triangulations
+6 vertices: 2 triangulations
+7 vertices: 5 triangulations
+8 vertices: 14 triangulations
+9 vertices: 50 triangulations
+10 vertices: 233 triangulations
+58 copies of the two kinds are triangulated spheres
+all graphs, n=4, 6 edges: 1 graphs, least number 1, attained 1 times
+all graphs, n=5, 9 edges: 10 graphs, least number 3, attained 10 times
+all graphs, n=6, 12 edges: 455 graphs, least number 1, attained 15 times
+all graphs, n=7, 16 edges: 20349 graphs, least number 3, attained 105 times
+all graphs, n=8, 20 edges: 3108105 graphs, least number 3, attained 4032 times
+example, n=5: 3 copies, formula 3
+example, n=6: 3 copies, formula 3
+example, n=7: 6 copies, formula 6
+example, n=8: 4 copies, formula 4
+example, n=9: 8 copies, formula 8
+example, n=10: 8 copies, formula 8
+second counter, all graphs, n=6, 12 edges: 455 graphs, least number 1, attained 15 times
+second counter, all graphs, n=7, 16 edges: 20349 graphs, least number 3, attained 105 times
+second counter, example, n=5: 3 copies, formula 3
+second counter, example, n=6: 3 copies, formula 3
+second counter, example, n=7: 6 copies, formula 6
+second counter, example, n=8: 4 copies, formula 4
+second counter, example, n=9: 8 copies, formula 8
+second counter, example, n=10: 8 copies, formula 8
+second counter, example, n=11: 12 copies, formula 12
+second counter, example, n=12: 9 copies, formula 9
+second counter, example, n=13: 15 copies, formula 15
+second counter, example, n=14: 15 copies, formula 15
+second counter, example, n=15: 20 copies, formula 20
+second counter, example, n=16: 16 copies, formula 16
+Theorem 2, K_{4,4} plus 4 edges: 495 graphs, least number 4, attained 9 times, equality with ab/4 9 times
+Theorem 2, K_{5,4} plus 5 edges: 4368 graphs, least number 6, attained 72 times, equality with ab/4 0 times
+Theorem 2, K_{5,5} plus 5 edges: 15504 graphs, least number 8, attained 900 times, equality with ab/4 0 times
+Theorem 2, K_{6,5} plus 6 edges: 177100 graphs, least number 10, attained 1500 times, equality with ab/4 0 times
+Theorem 2, K_{6,6} plus 6 edges: 593775 graphs, least number 9, attained 225 times, equality with ab/4 225 times
+Theorem 2, K_{7,5} plus 7 edges: 2629575 graphs, least number 10, attained 32280 times, equality with ab/4 0 times
+K_{4,4} plus 4 edges, n=8, 20 edges: 495 graphs, least number 4, attained 9 times
+forest lemma: n=8, 3000 random graphs, 1648 with missing pairs, 4 times equality
+forest lemma: n=9, 3000 random graphs, 1280 with missing pairs, 0 times equality
+forest lemma: n=10, 3000 random graphs, 2073 with missing pairs, 0 times equality
+forest lemma: n=11, 3000 random graphs, 2014 with missing pairs, 0 times equality
+forest lemma: n=12, 3000 random graphs, 2325 with missing pairs, 0 times equality
+forest lemma: n=13, 3000 random graphs, 2310 with missing pairs, 0 times equality
+forest lemma: n=14, 3000 random graphs, 2423 with missing pairs, 0 times equality
+Lemma 2: 172274 families of 2 pairs, 142203 families of 3 pairs, 36014 families of 4 pairs, 6692 families of 5 pairs, 719 families of 6 pairs; equality 199727 times
+one special vertex: n=8, 2000 random graphs, 672 with components not joined to w, 38 times equality
+one special vertex: n=9, 2000 random graphs, 661 with components not joined to w, 15 times equality
+one special vertex: n=10, 2000 random graphs, 1119 with components not joined to w, 13 times equality
+one special vertex, any number of edges: n=8, 4000 random graphs, 2113 with components not joined to w, 96 times equality
+one special vertex, any number of edges: n=9, 4000 random graphs, 2384 with components not joined to w, 55 times equality
+one special vertex, any number of edges: n=10, 4000 random graphs, 2466 with components not joined to w, 32 times equality
+control one edge less, n=8: rejected
+control Theorem 2 with one edge less: rejected
+control Theorem 2 with (a+1)(b+1)/4 in place of ab/4: rejected
+control Theorem 2 without the condition a < 2b-2: rejected
+control Lemma 1 with one edge less: rejected
+control Lemma 2 with min in place of max: rejected
+control inequality (15) with one edge less: rejected
+control count of Step 4 with x_A >= 1 in place of x_A >= j_B+1: rejected
+control kind 2 with only one end joined: rejected
+ALL CHECKS PASSED
